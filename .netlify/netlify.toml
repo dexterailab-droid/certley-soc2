@@ -1,0 +1,26 @@
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "/Users/dexter/Documents/CODEX/deliverables/2026-05-12-certley/src"
+publishOrigin = "default"
+base = "/Users/dexter/Documents/CODEX/deliverables/2026-05-12-certley/src"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
